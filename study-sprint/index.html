@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="Study Sprint: uma rotina diária de estudos com prática, revisão e projetos de portfólio." />
+    <title>Study Sprint | Gustavo Lima</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio"><span class="brand-mark">S</span><span>STUDY<span class="brand-accent">SPRINT</span></span></a>
+      <a class="back-link" href="https://rlgustavo.github.io">Portfólio de Gustavo <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> APRENDER · PRATICAR · CONSTRUIR</p>
+          <h1>Um passo por dia.<br /><span>Um projeto de cada vez.</span></h1>
+          <p class="hero-lead">Uma rotina de estudo que transforma aulas em prática e prática em projetos para o portfólio.</p>
+          <div class="hero-meta"><span>60 min por dia</span><span>7 dias por semana</span><span>Foco em projetos reais</span></div>
+        </div>
+        <aside class="streak-card" aria-label="Resumo da rotina">
+          <span class="streak-icon">✦</span>
+          <p class="eyebrow">META DA SEMANA</p>
+          <strong>7 sessões</strong>
+          <span>Uma sessão curta conta. Consistência vem antes de velocidade.</span>
+        </aside>
+      </section>
+
+      <section class="shell section-block" aria-labelledby="routine-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">PLANO SEMANAL</p><h2 id="routine-title">Sua rotina diária</h2></div>
+          <p>Em cada sessão: 35 min de aula, 20 min de exercício e 5 min para registrar o que aprendeu.</p>
+        </div>
+        <div class="routine-grid" id="routine-grid"></div>
+        <p class="saved-note" id="saved-note" aria-live="polite">Seu progresso fica salvo neste navegador.</p>
+      </section>
+
+      <section class="shell section-block" aria-labelledby="sprint-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">SPRINT PROFISSIONAL</p><h2 id="sprint-title">O que vamos construir</h2></div>
+          <p>Uma trilha por vez, com entregas pequenas que podem ser demonstradas no GitHub.</p>
+        </div>
+        <div class="track-grid">
+          <article class="track-card track-card--primary">
+            <span class="track-number">01 / BACKEND</span><h3>API de acompanhamento de estudos</h3>
+            <p>Uma API REST para cadastrar cursos, registrar progresso e organizar tarefas. Evolução planejada com Java, Spring Boot, banco de dados e testes.</p>
+            <div class="tags"><span>Java</span><span>Spring Boot</span><span>REST</span><span>SQL</span></div>
+          </article>
+          <article class="track-card">
+            <span class="track-number">02 / FRONTEND</span><h3>Painel de progresso</h3>
+            <p>Uma interface Angular para consultar cursos, atualizar o avanço e visualizar as próximas tarefas.</p>
+            <div class="tags"><span>Angular</span><span>TypeScript</span><span>HTML</span><span>CSS</span></div>
+          </article>
+          <article class="track-card">
+            <span class="track-number">03 / JOGOS</span><h3>Protótipo jogável</h3>
+            <p>Um projeto curto em Unity ou Godot para demonstrar lógica, mecânicas, interface e publicação.</p>
+            <div class="tags"><span>Unity</span><span>Godot</span><span>C#</span><span>Game design</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="shell section-block exercise-block" aria-labelledby="exercise-title">
+        <div class="exercise-label"><span class="exercise-icon">⌘</span><div><p class="eyebrow">EXERCÍCIO INICIAL</p><h2 id="exercise-title">Modele o cadastro de cursos</h2></div></div>
+        <p>Antes de escrever código, descreva como o sistema guardaria um curso. Inclua título, tecnologia, status, percentual de conclusão e próxima tarefa.</p>
+        <ol>
+          <li>Escreva um exemplo de objeto JSON para um curso.</li>
+          <li>Defina três status possíveis e explique quando usar cada um.</li>
+          <li>Liste as rotas REST para listar, cadastrar, atualizar e remover um curso.</li>
+          <li>Inclua uma validação para impedir progresso menor que 0% ou maior que 100%.</li>
+        </ol>
+        <p class="exercise-footer"><strong>Entrega:</strong> salve suas respostas em <code>docs/modelagem-inicial.md</code> no repositório do projeto.</p>
+      </section>
+
+      <footer class="footer shell"><span>Study Sprint · Gustavo Lima</span><span>Construído com HTML, CSS e JavaScript</span></footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
